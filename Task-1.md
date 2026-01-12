@@ -127,3 +127,25 @@ The main.c file shows how an application uses a firmware library through APIs. I
 ***
 
 ## 5. How to compile and Run these programs
+
+**Step 1. clone github repository**
+
+    git clone https://github.com/sushilkumar-dev/VSDSquadron-RISC-Intern.git
+    cd VSDSquadron-RISC-Intern
+    cd Task1_code_files
+
+
+<img width="480" height="340" alt="1" src="https://github.com/user-attachments/assets/69342395-352d-471d-a820-67f784a4d90c" />
+
+<br>
+<br>
+<br>
+<br>
+
+**Step 2. Build and Run the codes**
+
+    gcc main.c gpio.c -o task1_demo
+    ./task1_demo
+
+
+<img width="480" height="340" alt="2" src="https://github.com/user-attachments/assets/97e41409-8870-43ee-98c9-2b8a8ca14863" />
