@@ -7,9 +7,11 @@
 **Block diagram of firmware development**
 
 
-<img width="375" height="420" alt="firmware" src="https://github.com/user-attachments/assets/6a104ef8-bf75-4abe-b6ee-67bc9f99e965" />
+![Firmware VSDSquadron task1](https://github.com/user-attachments/assets/8fac98e9-2b86-42b0-8821-0f62b376238e)
 
 
+
+width="375" height="420"
 ***
 
 ## 2. Why APIs are important in embedded systems?
@@ -18,7 +20,10 @@ APIs (Application Programming Interfaces) provide a standardized and structured 
 
 **Block diagram of APIs development**
 
-<img width="337" height="525" alt="apis" src="https://github.com/user-attachments/assets/f9f85c87-26e9-4920-af6e-092e26b02090" />
+
+
+![APIs VSDSquadron task1](https://github.com/user-attachments/assets/8d744cc0-c199-4509-b7a3-fb5492e1fa1a)
+
 
 ***
 
@@ -27,7 +32,10 @@ APIs (Application Programming Interfaces) provide a standardized and structured 
 The application code calls GPIO functions such as `gpio_init()` and `gpio_write()` using APIs defined in `gpio.h`.
 These API calls are implemented in `gpio.c`, which controls the hardware peripherals like GPIO pins.
 
-<img width="832" height="678" alt="example" src="https://github.com/user-attachments/assets/670e17f1-1581-4fb6-a2f8-c60fda3c1f24" />
+
+
+![example of firmware VSDS](https://github.com/user-attachments/assets/282046d0-d350-47f5-8ef1-a87bbdc2de89)
+
 
 
 [click to view.pdf](https://github.com/user-attachments/files/24587278/example.of.firmware.VSDS.pdf)
