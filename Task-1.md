@@ -10,8 +10,6 @@
 ![Firmware VSDSquadron task1](https://github.com/user-attachments/assets/8fac98e9-2b86-42b0-8821-0f62b376238e)
 
 
-
-width="375" height="420"
 ***
 
 ## 2. Why APIs are important in embedded systems?
